@@ -1,4 +1,3 @@
-
 # Event Ticket Booking System
 
 A full-stack web application for managing events and booking tickets. Customers can browse upcoming events, register, log in, book tickets, view booking history, and cancel bookings. Administrators can manage events and ticket availability.
@@ -21,23 +20,13 @@ A full-stack web application for managing events and booking tickets. Customers 
 
 ## Technology Stack
 
-**Frontend**
-- React
-- Vite
-- Tailwind CSS
-- JavaScript
+**Frontend:** React, Vite, Tailwind CSS, JavaScript
 
-**Backend**
-- Python
-- Django
-- Django REST Framework
-- SimpleJWT
+**Backend:** Python, Django, Django REST Framework, SimpleJWT
 
-**Database**
-- PostgreSQL
+**Database:** PostgreSQL
 
-**API Documentation**
-- Swagger / drf-spectacular
+**API Documentation:** Swagger / drf-spectacular
 
 ## Project Structure
 
@@ -52,6 +41,9 @@ event-ticket-booking/
 │   ├── src/
 │   ├── public/
 │   └── package.json
+├── screenshots/
+├── prompts/
+├── test-reports/
 └── README.md
 ```
 
@@ -64,94 +56,73 @@ event-ticket-booking/
 
 ## Backend Setup
 
-Open a terminal:
-
-```bash
-cd backend
-```
-
-Activate the virtual environment in PowerShell:
-
 ```powershell
+cd backend
 ..\.venv\Scripts\Activate.ps1
-```
-
-Install dependencies:
-
-```bash
 pip install -r requirements.txt
 ```
 
-Configure your PostgreSQL database credentials in the backend environment/settings.
+Configure PostgreSQL credentials and Django SECRET_KEY in `backend/.env`.
 
 Run migrations:
 
-```bash
+```powershell
 python manage.py migrate
 ```
 
 Create an administrator account:
 
-```bash
+```powershell
 python manage.py createsuperuser
 ```
 
 Start the backend:
 
-```bash
+```powershell
 python manage.py runserver
 ```
 
-Backend URL:
-
-http://127.0.0.1:8000/
+Backend URL: http://127.0.0.1:8000/
 
 ## Frontend Setup
 
 Open another terminal:
 
-```bash
+```powershell
 cd frontend
 npm install
 npm run dev
 ```
 
-Frontend URL:
-
-http://localhost:5173/
+Frontend URL: http://localhost:5173/
 
 ## API Documentation
 
-Swagger documentation:
-
-http://127.0.0.1:8000/api/docs/
+Swagger: http://127.0.0.1:8000/api/docs/
 
 ## Testing
 
 Backend tests:
 
-```bash
+```powershell
 cd backend
 python manage.py test
 ```
 
-**Latest backend test result:** 45 tests passed.
-
 Frontend lint:
 
-```bash
+```powershell
 cd frontend
 npm run lint
 ```
 
 Frontend production build:
 
-```bash
-cd frontend
+```powershell
 npm run build
 ```
 
-Both frontend checks completed successfully.
+Latest recorded backend test result: 45 tests passed.
 
 ## Business Rules
 
@@ -163,16 +134,16 @@ Both frontend checks completed successfully.
 - Bookings cannot be cancelled more than once.
 - Eligible cancellations restore ticket availability.
 - Booking records retain the ticket price at the time of booking.
+- Events with associated bookings cannot be deleted.
 
 ## AI Usage
 
 AI tools were used as development assistance for understanding requirements, debugging, code review, test guidance, and documentation preparation.
 
-All generated or suggested code was reviewed, integrated, and tested as part of the project development process.
+See `prompts/AI_CONVERSATION_HISTORY.md` for the conversation reference.
 
 ## Project Status
 
-- Frontend lint: Passed
-- Frontend production build: Passed
-- Backend automated tests: 45 passed
-- Manual booking and cancellation testing: Completed
+- Backend automated tests: 45 passed.
+- Manual booking and cancellation testing: Completed.
+- Frontend lint and production build: Previously passed; rerun before release.
