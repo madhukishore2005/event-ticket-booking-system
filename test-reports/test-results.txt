@@ -1,0 +1,28 @@
+EVENT TICKET BOOKING SYSTEM
+BACKEND TEST EXECUTION RESULTS
+
+Command:
+python manage.py test
+
+Environment:
+Django 5.2.20
+Python 3.11.5
+Database: PostgreSQL
+
+Actual Test Output:
+
+Found 45 test(s).
+Creating test database for alias 'default'...
+System check identified no issues (0 silenced).
+.............................................
+----------------------------------------------------------------------
+Ran 45 tests in 67.277s
+
+OK
+Destroying test database for alias 'default'...
+
+SUMMARY:
+Total Tests: 45
+Passed: 45
+Failed: 0
+Overall Status: PASS
