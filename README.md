@@ -28,24 +28,7 @@ A full-stack web application for managing events and booking tickets. Customers 
 
 **API Documentation:** Swagger / drf-spectacular
 
-## Project Structure
 
-```text
-event-ticket-booking/
-├── backend/
-│   ├── accounts/
-│   ├── bookings/
-│   ├── events/
-│   └── config/
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   └── package.json
-├── screenshots/
-├── prompts/
-├── test-reports/
-└── README.md
-```
 
 ## Prerequisites
 
